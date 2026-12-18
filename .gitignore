@@ -1,0 +1,14 @@
+.venv/
+.venv-verificacion/
+__pycache__/
+.DS_Store
+.env
+# Datos locales y configuración personal
+estado/
+logs/
+config/materias.yaml
+perfil_navegador/
+# Material de cátedra: nunca se publica
+*.pdf
+*.mp4
+*.wav

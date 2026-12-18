@@ -1,0 +1,38 @@
+# Configuración del sistema (ejemplo). Copiar como materias.yaml y completar.
+# Sin contraseñas ni tokens: van en el Llavero de macOS (ver configurar_credenciales.py).
+
+# Todo el material de estudio vive acá. El sistema no crea carpetas fuera de esta raíz.
+raiz_material: "~/Estudio"
+
+# Carpeta de entrega en Google Drive: libros y novedades.md.
+# El * reemplaza a la cuenta; tiene que haber una sola cuenta de Drive en la Mac.
+destino: "~/Library/CloudStorage/GoogleDrive-*/My Drive/Estudio"
+
+telegram:
+  recordar_horas: 6     # "Más tarde": cuánto esperar antes de volver a preguntar
+
+redaccion:
+  max_clases_por_corrida: 2     # solo en la corrida de la noche
+  modelo: sonnet
+  minutos: 45                   # tiempo máximo de cada paso
+  # Referencia de tono y profundidad para el libro (opcional).
+  ejemplo_estilo: ""
+
+campus:
+  mi_campus:
+    nombre: Campus
+    url: https://campus.ejemplo.edu
+    adaptador: moodle_api
+    credencial_llavero: campus-ejemplo
+    carpeta_base: "~/Estudio/Campus"
+
+# Cursos vigilados. Los ids se ven con:  cd codigo && ../.venv/bin/python vigilante.py --listar-cursos
+materias:
+  - nombre: Data Analytics
+    campus: mi_campus
+    curso_id: 123
+    tipo: programacion            # matematica | programacion
+    activo: true
+    carpetas_drive:               # carpetas que el campus no enlaza (opcional)
+      - titulo: Grabaciones de clases
+        url: https://drive.google.com/drive/folders/ID_DE_LA_CARPETA
