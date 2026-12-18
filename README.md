@@ -15,7 +15,7 @@ El sistema automatiza ese trabajo de punta a punta: detecta el material nuevo, l
 ## Cómo funciona
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Campus Moodle<br>y Google Drive] -->|vigilante.py| B[Cola en SQLite]
     B -->|descarga| C[Videos, PDF<br>y presentaciones]
     C -->|Whisper + Ollama<br>local| D[Transcripción limpia,<br>secciones y capturas]
